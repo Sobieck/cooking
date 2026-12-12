@@ -31,7 +31,7 @@ Bring to simmer over med. Heat
 
 Stir to dissolve sugar, then don't stir for 15 minutes. 
 
-The caramel should be a deep amber. 
+The caramel should be a deep amber. 340F-350F
 
 Remove pan and slowly add cream and milk. Heat up to 175F
 
